@@ -1,6 +1,6 @@
-This Quiz Website is created using html , css and javascript .
-This Quiz  Website is a static website for beginners who really are intersted in learing how website works .
-Now working of this website :-
+The Quiz Website is created using html , css and javascript .
+This is a static website for beginners who are intersted in learing how website works .
+Working :-
  1) In this website we have limited amout of questions with 4 choices to select from
  2) If the user select wrong choice the choice box will be covert red in color.
  3) Else the choice box will be coverted light green in color.

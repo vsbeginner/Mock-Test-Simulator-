@@ -1,70 +1,96 @@
 *{
-    margin: 0;
-    padding: 0;
-    font-family: 'Poppins', sans-serif;
-    box-sizing: border-box
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
 }
+
 body{
-    background: #001e4d;
+background:#001e4d;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
 }
+
+body.dark{
+background:#121212;
+color:white;
+}
+
 .app{
-    background: #fff;
-    width:90%;
-    max-width: 600px;
-    margin: 100px auto 0;
-    border-radius: 10px;
-    padding: 30px;
+background:white;
+width:90%;
+max-width:700px;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,.2);
 }
-.app h1{
-    font-size: 25px;
-    color: #001e4d;
-    font-weight: 600;
-    border-bottom: 1px solid #333;
-    padding-bottom: 30px;
+
+body.dark .app{
+background:#1e1e1e;
 }
-.quiz{
-    padding: 20px 0;
+
+.top-bar{
+display:flex;
+justify-content:space-between;
+margin-bottom:20px;
 }
+
 .quiz h2{
-    font-size: 18px;
-    color: #001e4d;
-    font-weight: 600;
+margin-bottom:15px;
 }
+
 .btn{
-    background: #fff;
-    color: #222;
-    font-weight: 500;
-    width: 100%;
-    border: 1px solid #222;
-    padding: 10px;
-    margin: 10px 0;
-    text-align: left;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: all 0.3s;
+display:block;
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid #444;
+background:white;
+cursor:pointer;
+border-radius:6px;
 }
-.btn:hover:not([disabled]){
-    background: #222;
-    color:#fff;
+
+.btn:hover{
+background:#eee;
 }
-.btn:disabled{
-    cursor:no-drop;
+
+.selected{
+background:#9aeabc;
 }
-#next-btn{
-    background: #001e4d;
-    color: #fff;
-    font-weight:500;
-    width:150px;
-    border: 0;
-    padding: 10px;
-    margin: 20px auto 0;
-    border-radius: 4px;
-    cursor: pointer;
-    display: none;
+
+.selected{
+background:#9aeabc;
+border:2px solid #2ecc71;
 }
-.correct{
-    background: #9aeabc;
+
+.navigation{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
 }
-.incorrect{
-    background: #ff9393;
+
+.navigation button{
+padding:10px 15px;
+border:none;
+background:#001e4d;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+#submit-btn{
+background:#27ae60;
+}
+
+.hidden{
+display:none;
+}
+
+.review-card{
+border:1px solid #ccc;
+padding:15px;
+margin-top:10px;
+border-radius:6px;
 }

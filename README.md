@@ -198,8 +198,9 @@ The interface dynamically updates using DOM rendering functions without using fr
 
 ---
 # Project Demo
-Click the video below to watch the video 
 https://github.com/vsbeginner/Mock-Test-Simulator-/raw/main/demo.mp4
+
+---
 
 # Future Improvements
 

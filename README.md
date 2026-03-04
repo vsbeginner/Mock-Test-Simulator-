@@ -197,6 +197,9 @@ Ensuring answers remained hidden until submission required separating:
 The interface dynamically updates using DOM rendering functions without using frameworks.
 
 ---
+# Project Demo
+Click the video below to watch the video 
+https://github.com/vsbeginner/Mock-Test-Simulator-/raw/main/demo.mp4
 
 # Future Improvements
 

@@ -1,230 +1,129 @@
+<div align="center">
+
 # Mock Test Simulator
+### Computer-Based Competitive Examination & Real-Time Performance Analytics Engine
 
-A browser-based exam simulator built with **HTML, CSS, and JavaScript** that mimics the experience of solving a timed competitive exam.
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-Semantic%20Markup-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Modern%20Flexbox%20%26%20Grid-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Chart.js](https://img.shields.io/badge/Chart.js-Data%20Visualization-FF6384.svg?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 
-The project allows users to attempt **30 randomized questions**, track progress through the exam, submit responses, and analyze performance through **visual statistics and detailed answer reviews**.
-
----
-
-# Project Overview
-
-This project simulates the workflow of a **real competitive exam interface** similar to NIMCET or other computer-based tests.
-
-Users can:
-
-* Attempt a **timed quiz**
-* Navigate between questions
-* Select and update answers
-* Submit the exam
-* View performance statistics through a **pie chart**
-* Review answers with explanations
-
-The goal of this project is to demonstrate:
-
-* **DOM manipulation**
-* **State management in vanilla JavaScript**
-* **Interactive UI behavior**
-* **Data-driven UI rendering**
-* **Basic exam system logic**
+<p align="center">
+  <b>A responsive, client-side examination simulator replicating the rigorous interface mechanics of high-stakes competitive tests.</b><br>
+  Engineered with deterministic vanilla JavaScript state management, dynamic DOM reconciliation, countdown timers, randomized assessment pools, and statistical post-exam telemetry.
+</p>
 
 ---
 
-# Problem Statement
+</div>
 
-Many beginner web development projects focus on static or simplistic quizzes that reveal answers immediately.
+## Executive Summary
 
-However, real exam systems:
+Standard web assessment tutorials commonly deploy trivial quizzes that disclose answers instantaneously, failing to replicate the cognitive pressure and procedural realities of professional Computer-Based Tests (CBT) such as NIMCET, GATE, and university entrance exams. 
 
-* Do **not reveal answers during the test**
-* Allow **navigation between questions**
-* Track **user selections**
-* Provide **post-exam analysis**
-
-This project recreates those mechanics using **pure front-end technologies**.
+**Mock Test Simulator** bridges this gap by architecting a production-grade, zero-dependency browser examination environment. The engine enforces strict state isolation between the active examination session and the underlying answer keys. Candidates navigate through **30 randomized multi-domain technical questions** under active timer constraints, update responses dynamically without premature feedback, and unlock comprehensive graphical score breakdowns and granular question-by-question rationales upon final submission.
 
 ---
 
-# Solution Approach
+## 🎥 Interactive Video Demonstration & UI Flow
 
-The application uses **JavaScript-driven state management** to control:
+<div align="center">
 
-* Current question index
-* User answer selections
-* Countdown timer
-* Exam submission state
-* Result analytics
-* Review interface
+<video src="https://github.com/vsbeginner/Mock-Test-Simulator-/raw/main/demo.mp4" controls="controls" width="100%"></video>
 
-All questions are stored as structured JavaScript objects, making the system **easy to extend or modify**.
+<sub><b>Interactive Walkthrough:</b> Live dynamic examination flow, question navigation, timed countdown, and real-time performance analytics.</sub>
+
+</div>
 
 ---
 
-# Key Features
+## Architectural Taxonomy & Execution Flow
 
-### Exam Mode
-
-* 30-question mock test
-* Realistic exam navigation
-* Answer selection without revealing correctness
-
-### Timer System
-
-* Countdown timer during the exam
-* Auto submission when time expires
-
-### Question Navigation
-
-* Next / Previous question navigation
-* Selected answers remain saved
-
-### Result Visualization
-
-* Post-exam **pie chart** analysis
-* Displays correct vs incorrect attempts
-
-### Review Mode
-
-After submission users can:
-
-* Review each question
-* Compare selected answers with correct answers
-* Read detailed explanations
-
-### Dark Mode
-
-Optional **dark theme toggle** for better UI experience.
-
----
-
-# Tech Stack
-
-| Technology           | Purpose              |
-| -------------------- | -------------------- |
-| **HTML5**            | Page structure       |
-| **CSS3**             | Styling and layout   |
-| **JavaScript (ES6)** | Application logic    |
-| **Chart.js**         | Result visualization |
-
----
-
-# Project Architecture
-
-The project follows a simple **component-like structure using DOM manipulation**.
+The simulator employs a unidirectional state architecture implemented without external frontend frameworks, ensuring near-instantaneous load times and deterministic state transitions:
 
 ```
-User Interface
-      │
-      ▼
-Question Rendering
-      │
-      ▼
-User Interaction
-(Select Answer / Navigate)
-      │
-      ▼
-State Management
-(currentQuestion, answers)
-      │
-      ▼
-Exam Submission
-      │
-      ▼
-Result Analysis
-(Chart.js)
-      │
-      ▼
-Answer Review
+┌────────────────────────────────────────────────────────────────────────────────────────┐
+│                                 MOCK TEST ENGINE RUNTIME                               │
+└────────────────────────────────────────────────────────────────────────────────────────┘
+       │
+       ▼
+ ┌──────────────┐      ┌─────────────────────────┐      ┌─────────────────────────┐
+ │ Timer Daemon │ ──►  │ Reactive State Machine  │ ──►  │ Dynamic DOM Renderer    │
+ │ (Auto-Submit)│      │ (Active Index, Answers) │      │ (Clean Question Cards)  │
+ └──────────────┘      └─────────────────────────┘      └─────────────────────────┘
+                                    │
+                       User Submission Trigger
+                                    │
+                                    ▼
+                       ┌─────────────────────────┐
+                       │ Result Evaluator Engine │
+                       └─────────────────────────┘
+                                    │
+                    ┌───────────────┴───────────────┐
+                    ▼                               ▼
+       ┌────────────────────────┐      ┌────────────────────────┐
+       │ Chart.js Visualizer    │      │ Deep Review Terminal   │
+       │ (Score Split Radar/Pie)│      │ (Explanations & Keys)  │
+       └────────────────────────┘      └────────────────────────┘
 ```
 
 ---
 
-# Folder Structure
+## Core Technical Features
 
+| Module | Technical Implementation | Practical Candidate Benefit |
+|:---|:---|:---|
+| **Deterministic State Guard** | Encapsulated in-memory JS state machine decoupling option selection from correctness verification. | Eliminates prompt leakage; answers cannot be inspected via trivial DOM attributes during the test. |
+| **Active Countdown Daemon** | `setInterval` asynchronous worker with real-time UI synchronization and automatic hard-cutoff trigger. | Trains time allocation discipline under realistic test conditions. |
+| **Bidirectional Navigation** | Index-driven dynamic DOM re-rendering preserving candidate state across forward and backward traversals. | Allows strategic question skipping, reviewing, and answering at candidate pace. |
+| **Graphical Telemetry** | Dynamic canvas rendering via Chart.js visualizing aggregate accuracy ratios (Correct vs. Incorrect). | Provides immediate visual feedback on conceptual readiness. |
+| **Deep Review Terminal** | Post-test comparative modal juxtaposing candidate choices against verified solution rationales. | Facilitates targeted error remediation and rapid conceptual reinforcement. |
+| **Ergonomic UI Modes** | CSS variable architecture enabling instantaneous high-contrast Light and Dark mode toggling. | Prevents visual fatigue during prolonged diagnostic testing sessions. |
+
+---
+
+## Technical Specifications & Stack
+
+- **Client Runtime**: Pure ECMAScript 6+ (Vanilla JS), zero framework overhead
+- **DOM Engine**: Procedural functional rendering via standard Browser Web APIs
+- **Visual Presentation**: Responsive CSS3 Flexbox & Grid architecture with CSS Custom Properties
+- **Data Visualization**: Chart.js v4.x (Canvas-based responsive rendering)
+- **Asset Footprint**: Self-contained single-page application (`index.html`, `style.css`, `script.js`)
+
+---
+
+## Quickstart & Local Reproduction
+
+Run the application locally without requiring complex toolchains or package managers:
+
+```bash
+# Clone the repository
+git clone https://github.com/vsbeginner/Mock-Test-Simulator-.git
+cd Mock-Test-Simulator-
+
+# Option 1: Open directly in your default browser
+start index.html
+
+# Option 2: Serve via lightweight Python local server (recommended)
+python -m http.server 8000
+# Navigate to: http://localhost:8000
 ```
-quiz-exam-simulator
-│
-├── index.html
-├── style.css
-├── script.js
-├── demo.mp4
-└── README.md
-```
-
-# Usage
-
-1️⃣ Start the mock exam
-
-2️⃣ Select answers for each question
-
-3️⃣ Navigate using **Next / Previous buttons**
-
-4️⃣ Click **Submit Exam**
-
-5️⃣ View your performance statistics
-
-6️⃣ Click **Review Answers** to analyze your mistakes
 
 ---
 
-# Example Result Output
+## Candidate Profile & Institutional Details
 
-After submission, users will see a pie chart like:
-
-```
-Correct Answers: 18
-Wrong Answers: 12
-```
-
-This provides a quick visual overview of exam performance.
-
----
-
-# Challenges & Learnings
-
-### Managing Application State
-
-Maintaining the selected answers and current question required a structured state approach.
-
-### Avoiding Immediate Answer Reveal
-
-Ensuring answers remained hidden until submission required separating:
-
-* selection logic
-* result evaluation logic
-
-### Dynamic UI Updates
-
-The interface dynamically updates using DOM rendering functions without using frameworks.
-
----
-# Project Demo
-https://github.com/vsbeginner/Mock-Test-Simulator-/raw/main/demo.mp4
+- **Candidate Name**: Vinayak Sharma
+- **Enrollment / Roll No**: 2501940012
+- **GitHub Profile**: [@vsbeginner](https://github.com/vsbeginner)
+- **LinkedIn Profile**: [Vinayak Sharma](https://www.linkedin.com/in/vinayak-sharma-24a8aa384/)
+- **Email Contact**: vsbeginner14@gmail.com
+- **Degree Program**: Master of Computer Applications (MCA)
+- **Institution**: Department of Computer Science & Engineering, K.R. Mangalam University
 
 ---
 
-# Future Improvements
-
-Potential upgrades to make the simulator more realistic:
-
-* Question palette navigation (1–30 grid)
-* Mark questions for review
-* Negative marking system
-* Section-based exams
-* Performance analytics per subject
-* Backend integration for persistent scores
-* Authentication system for users
-
----
-
-# Author
-
-**Vinayak Sharma**
-
-GitHub:
-https://github.com/vsbeginner
-
-LinkedIn:
-https://www.linkedin.com/in/vinayak-sharma-24a8aa384/
-
----
-
+<div align="center">
+  <sub>Developed for academic excellence and technical portfolio showcase. Licensed under the <a href="LICENSE">MIT License</a>.</sub>
+</div>
